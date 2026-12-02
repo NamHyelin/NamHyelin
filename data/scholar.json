@@ -3,14 +3,14 @@
   "source": "Google Scholar HTML",
   "acquisition": "direct_http",
   "scope": "Loaded profile rows (direct HTTP: first page, up to 100)",
-  "fetched_at": "2026-11-21 20:09 UTC",
+  "fetched_at": "2026-12-02 11:52 UTC",
   "papers": [
     {
       "title": "Language-oriented communication with semantic coding and knowledge distillation for text-to-image generation",
       "authors": "H Nam, J Park, J Choi, M Bennis, SL Kim",
       "publication": "ICASSP 2024-2024 IEEE International Conference on Acoustics, Speech and …, 2024",
       "year": "2024",
-      "citations": 78,
+      "citations": 79,
       "url": "https://scholar.google.com/citations?user=KTjNYtAAAAAJ&hl=en&view_op=view_citation&citation_for_view=KTjNYtAAAAAJ%3Au-x6o8ySG0sC"
     },
     {
@@ -84,6 +84,14 @@
       "year": "2025",
       "citations": 1,
       "url": "https://scholar.google.com/citations?user=KTjNYtAAAAAJ&hl=en&view_op=view_citation&citation_for_view=KTjNYtAAAAAJ%3AYsMSGLbcyi4C"
+    },
+    {
+      "title": "Dual-Stage Channel-Posterior Integration for MLM-Aided Token Communications",
+      "authors": "H Nam, J Lee, SW Ko, J Choi, SL Kim",
+      "publication": "arXiv preprint arXiv:2611.18958, 2026",
+      "year": "2026",
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?user=KTjNYtAAAAAJ&hl=en&view_op=view_citation&citation_for_view=KTjNYtAAAAAJ%3AufrVoPGSRksC"
     },
     {
       "title": "Image-Text 멀티모달 변환을 통한 의미 전달 기반 Semantic 통신",

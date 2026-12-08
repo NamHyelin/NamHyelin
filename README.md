@@ -33,10 +33,6 @@
 <!-- SCHOLAR:START -->
 ## Publications
 
-<a href="https://scholar.google.com/citations?user=KTjNYtAAAAAJ">
-    <img src="https://img.shields.io/badge/GMAIL-262139?style=for-the-badge&logo=gmail&logoColor=F472B6" height="29" alt="Google Scholar" />
-  </a>
-
 | Publication | Year | Citations |
 | :--- | ---: | ---: |
 | [Language-oriented communication with semantic coding and knowledge distillation for text-to-image generation](https://scholar.google.com/citations?user=KTjNYtAAAAAJ&hl=en&view_op=view_citation&citation_for_view=KTjNYtAAAAAJ%3Au-x6o8ySG0sC) | 2024 | 79 |

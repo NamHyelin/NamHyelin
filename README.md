@@ -68,7 +68,7 @@
 
 <a href="https://www.northeastern.edu/">
   <img src="https://www.google.com/s2/favicons?domain=northeastern.edu&sz=128" width="24" height="24" alt="Northeastern"/>
-  <img src="https://img.shields.io/badge/Northeastern_University_·_Boston,_USA-252341?style=for-the-badge" height="27"/>
+  <img src="https://img.shields.io/badge/Northeastern_University_·_Boston,_U.S.-252341?style=for-the-badge" height="27"/>
 </a><br/>
 
 <a href="https://www.isct.ac.jp/en">
